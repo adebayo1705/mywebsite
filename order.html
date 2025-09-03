@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Order Online | Brew Haven Coffee</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Global + Page-specific CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/order.css">
+</head>
+<body>
+  <!-- Header -->
+    <header class="site-header">
+  <a href="index.html" class="logo">
+    <img src="images/mainlogo.png" alt="Brew Haven Logo" class="logo-img" />
+  </a>
+      <nav aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html" class="active">Order Online</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="order-hero">
+    <div class="order-hero-content">
+      <h1>Order Your Favorites Online</h1>
+      <p>Freshly brewed coffee and pastries, ready for pickup at your convenience.</p>
+    </div>
+  </section>
+
+  <!-- ===== Coffee Drinks ===== -->
+  <section id="coffee" class="order-section coffee-drinks">
+    <h1>Coffee Drinks</h1>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Latte</h3>
+          <p class="card__meta">$5.00</p>
+          <button class="btn-primary add-to-cart" data-name="Latte" data-price="5.00">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Cappuccino</h3>
+          <p class="card__meta">$4.50</p>
+          <button class="btn-primary add-to-cart" data-name="Cappuccino" data-price="4.50">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Espresso</h3>
+          <p class="card__meta">$3.25</p>
+          <button class="btn-primary add-to-cart" data-name="Espresso" data-price="3.25">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Cold Brew</h3>
+          <p class="card__meta">$4.75</p>
+          <button class="btn-primary add-to-cart" data-name="Cold Brew" data-price="4.75">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Pastries ===== -->
+  <section id="pastries" class="order-section pastries">
+    <h2>Pastries</h2>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Croissant</h3>
+          <p class="card__meta">$3.25</p>
+          <button class="btn-primary add-to-cart" data-name="Croissant" data-price="3.25">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Blueberry Muffin</h3>
+          <p class="card__meta">$3.50</p>
+          <button class="btn-primary add-to-cart" data-name="Blueberry Muffin" data-price="3.50">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Banana Bread</h3>
+          <p class="card__meta">$3.75</p>
+          <button class="btn-primary add-to-cart" data-name="Banana Bread" data-price="3.75">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Cinnamon Roll</h3>
+          <p class="card__meta">$4.00</p>
+          <button class="btn-primary add-to-cart" data-name="Cinnamon Roll" data-price="4.00">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Specialty Drinks ===== -->
+  <section id="specialty" class="order-section specialty">
+    <h2>Specialty Drinks</h2>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Matcha Latte</h3>
+          <p class="card__meta">$5.25</p>
+          <button class="btn-primary add-to-cart" data-name="Matcha Latte" data-price="5.25">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Chai Latte</h3>
+          <p class="card__meta">$4.75</p>
+          <button class="btn-primary add-to-cart" data-name="Chai Latte" data-price="4.75">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Mocha</h3>
+          <p class="card__meta">$5.50</p>
+          <button class="btn-primary add-to-cart" data-name="Mocha" data-price="5.50">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__body">
+          <h3 class="card__title">Iced Caramel Macchiato</h3>
+          <p class="card__meta">$5.75</p>
+          <button class="btn-primary add-to-cart" data-name="Iced Caramel Macchiato" data-price="5.75">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Section -->
+  <div class="cart">
+    <h2>Your Cart</h2>
+    <ul class="cart-list">
+      <li>No items yet.</li>
+    </ul>
+    <p class="cart-total">Total: $0.00</p>
+    <label for="pickup-time" class="pickup-label">Pickup Time:</label>
+    <input type="time" id="pickup-time" class="pickup-input">
+    <button class="checkout-btn">Checkout</button>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta">
+  <div class="cta-content">
+    <h2>Stay Connected with Brew Haven</h2>
+    <p>Get the latest coffee tips, recipes, and exclusive offers straight to your inbox.</p>
+    <form class="cta-form">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit" class="btn-primary">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer-brand">
+        <img src="images/mainlogo.png" alt="Brew Haven Logo" class="footer-logo" />
+        <h4>Brew Haven</h4>
+        <p class="brand-tagline">Crafted Coffee, Cozy Moments.</p>
+        <p class="brand-text">
+          At Brew Haven, we believe coffee is more than just a drink—it’s a ritual of warmth and connection. 
+          Every cup is brewed with locally sourced beans, crafted by passionate baristas, and served with 
+          a touch of community spirit. Come sip, savor, and stay awhile.
+        </p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <ul>
+          <li>Email: hello@brewhaven.com</li>
+          <li>Phone: +1 (555) 123-4567</li>
+          <li>123 Brew Street, Coffee City</li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <ul class="social-icons">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Brew Haven Café. All rights reserved. | Crafted with ☕ & ❤️</p>
+    </div>
+  </footer>
+
+  <script src="js/order.js"></script>
+</body>
+</html>
